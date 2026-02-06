@@ -11,8 +11,8 @@
 
   <style>
     :root{
-      --hero-img: url('https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=2400&q=80');
-      --section2-img: url('https://images.unsplash.com/photo-1449844908441-8829872d2607?auto=format&fit=crop&w=1600&q=80');
+      --hero-img: url('{{ asset("images/Hero-apart.jpg") }}');
+      --section2-img: url('{{ asset("images/Info-apart.jpg") }}');
     }
 
     html, body { height:100%; }
